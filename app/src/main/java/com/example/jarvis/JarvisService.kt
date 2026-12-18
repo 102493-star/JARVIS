@@ -92,7 +92,7 @@ class JarvisService : Service() {
         )
         val n = Notification.Builder(this, channelId)
             .setContentTitle("J.A.R.V.I.S. activo")
-            .setContentText("Di "Jarvis" para hablarme (incluso con pantalla apagada)")
+            .setContentText("Di Jarvis para hablarme (incluso con pantalla apagada)")
             .setSmallIcon(android.R.drawable.ic_btn_speak_now)
             .build()
         ServiceCompat.startForeground(this, 1, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE)
